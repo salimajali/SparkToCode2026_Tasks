@@ -1,10 +1,15 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using System.Collections.Generic;
 
 namespace ECommerceApp.Models
 {
-    internal class Category
+    public class Category
     {
+        public int CategoryId { get; set; }
+
+        public string CategoryName { get; set; }
+            = string.Empty;
+
+        public List<Product> Products { get; set; }
+            = new List<Product>();
     }
 }
